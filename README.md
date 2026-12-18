@@ -1,3 +1,8 @@
+**If you're unsure how to install Single Slot Gear, send these two links to an AI assistant and ask for step-by-step help with Ravenfield on Windows.**
+
+BepInEx — <https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6>  
+Single Slot Gear — <https://github.com/Bl1tz-kid/Ravenfield-Single-Slot-Gear>
+
 # Single Slot Gear
 
 Equip a HYDRA, a DAGGER and a Workshop NLAW at the same time. Each takes one of the three existing gear slots. The standard deployment screen, primary weapon and sidearm slots stay as they are.
